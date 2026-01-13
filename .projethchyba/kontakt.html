@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aura Salon – Kontakt</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" type="image/png" href="assets/img/logo.png">
+
+</head>
+<body data-page="kontakt">
+
+<header class="site-header">
+  <div class="container">
+    <div class="navbar">
+      <a class="brand" href="index.html" aria-label="Aura Salon">
+        <img
+          src="assets/img/logo.png"
+          alt="Aura Salon – logo"
+          class="brand-mark"
+          width="28"
+          height="28"
+        />
+        <span>Aura salon</span>
+      </a>
+
+
+      <button class="mobile-toggle" data-mobile-toggle aria-expanded="false" aria-label="Menu">☰</button>
+
+      <nav class="nav" data-nav>
+        <a href="index.html" data-page="home">Home</a>
+        <a href="o-nas-i-oferta.html" data-page="o-nas">O nas i oferta</a>
+        <a href="rezerwacja.html" data-page="rezerwacja">Rezerwacja</a>
+        <a href="zespol-i-opinie.html" data-page="zespol">Zespół i opinie</a>
+        <a href="kontakt.html" data-page="kontakt">Kontakt</a>
+      </nav>
+
+      <div class="nav-cta">
+        <div class="toolbar" aria-label="Ustawienia wyglądu">
+          <button class="btn" type="button" data-font-dec aria-label="Zmniejsz rozmiar tekstu">A−</button>
+          <span class="badge" data-font-size-label aria-label="Aktualny rozmiar tekstu">100%</span>
+          <button class="btn" type="button" data-font-inc aria-label="Zwiększ rozmiar tekstu">A+</button>
+
+          <label class="sr-only" for="fontSelect">Czcionka</label>
+          <select class="select" id="fontSelect" data-font-select aria-label="Wybierz krój pisma">
+            <option value="sans">Sans</option>
+            <option value="serif">Serif</option>
+            <option value="mono">Mono</option>
+          </select>
+
+          <button class="btn btn-link" type="button" data-theme-toggle aria-pressed="false">
+            Tryb: Ciemny
+          </button>
+        </div>
+
+        <a class="btn btn-gold" href="rezerwacja.html">Umów wizytę</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero-wrap">
+    <div class="container">
+      <div class="hero">
+        <div class="hero-bg" style="background-image:url('assets/img/hero-5.jpg')"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <span class="badge">✦ Kontakt • Lokalizacja</span>
+          <h1>Skontaktuj się z nami</h1>
+          <p>Czekamy na Ciebie w naszym salonie – gotowi zadbać o Twój wygląd.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="rezerwacja.html">Umów wizytę</a>
+            <a class="btn btn-link" href="#formularz">Napisz wiadomość</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="panel pad">
+          <div class="kicker">Dane kontaktowe</div>
+          <h3 class="h3">Aura Salon</h3>
+
+          <div class="list">
+            <div class="item">
+              <div class="bullet" aria-hidden="true">📍</div>
+              <div>
+                <div class="value">ul. Piękna 12, 00-001 Warszawa</div>
+                <div class="label">Wejście od strony ulicy</div>
+              </div>
+            </div>
+
+            <div class="item">
+              <div class="bullet" aria-hidden="true">📞</div>
+              <div>
+                <div class="value">+48 123 456 789</div>
+                <div class="label">Zadzwoń w godzinach pracy</div>
+              </div>
+            </div>
+
+            <div class="item">
+              <div class="bullet" aria-hidden="true">✉</div>
+              <div>
+                <div class="value">kontakt@aurasalon.pl</div>
+                <div class="label">Odpowiadamy zwykle tego samego dnia</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="sep"></div>
+
+          <div class="kicker">Godziny otwarcia</div>
+          <div class="hours">
+            <div class="row"><span>Poniedziałek – Piątek</span><strong>9:00 – 19:00</strong></div>
+            <div class="row"><span>Sobota</span><strong>9:00 – 16:00</strong></div>
+            <div class="row"><span>Niedziela</span><strong>Zamknięte</strong></div>
+          </div>
+
+          <div class="sep"></div>
+
+          <div class="kicker">Znajdź nas w social mediach</div>
+          <div class="social">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Twitter">X</a>
+          </div>
+        </div>
+
+        <div class="map">
+          <!-- Zmień link iframe na swój (Google Maps / OpenStreetMap) -->
+          <iframe
+                allowfullscreen
+                data-location="Warsaw, Poland"
+                height="100%"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.google.com/maps?q=52.23184,21.01178&z=15&output=embed"
+                style="border:0;"
+                width="100%">
+            </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="formularz">
+    <div class="container">
+      <div class="panel pad">
+        <div class="section-title" style="text-align:left;">
+          <h2>Napisz do nas</h2>
+          <p>Wypełnij formularz – oddzwonimy lub odpiszemy.</p>
+        </div>
+
+        <form class="form" data-contact-form>
+          <input class="input" type="text" name="name" placeholder="Imię i nazwisko" required />
+          <input class="input" type="email" name="email" placeholder="Email" required />
+          <input class="input" type="tel" name="phone" placeholder="Telefon (opcjonalnie)" />
+          <textarea class="input" name="message" placeholder="Wiadomość" required></textarea>
+          <button class="btn btn-gold" type="submit">Wyślij</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:10px;">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>Aura salon</span>
+        </div>
+        <p>Zapraszamy do salonu w centrum Warszawy.</p>
+      </div>
+
+      <div>
+        <h5>KONTAKT</h5>
+        <p>ul. Piękna 12, 00-001 Warszawa</p>
+        <p>+48 123 456 789</p>
+        <p>kontakt@aurasalon.pl</p>
+      </div>
+
+      <div>
+        <h5>GODZINY OTWARCIA</h5>
+        <p>Poniedziałek – Piątek: 9:00 – 19:00</p>
+        <p>Sobota: 9:00 – 16:00</p>
+        <p>Niedziela: zamknięte</p>
+      </div>
+    </div>
+
+    <div class="mini">
+      <span>© 2026 Aura salon. Wszelkie prawa zastrzeżone.</span>
+      <div class="links">
+        <a href="#">Polityka Prywatności</a>
+        <a href="#">Regulamin</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

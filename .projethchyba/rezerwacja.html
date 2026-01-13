@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aura Salon – Rezerwacja</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" type="image/png" href="assets/img/logo.png">
+
+</head>
+<body data-page="rezerwacja">
+
+<header class="site-header">
+  <div class="container">
+    <div class="navbar">
+      <a class="brand" href="index.html" aria-label="Aura Salon">
+        <img
+          src="assets/img/logo.png"
+          alt="Aura Salon – logo"
+          class="brand-mark"
+          width="28"
+          height="28"
+        />
+        <span>Aura salon</span>
+      </a>
+
+      <button class="mobile-toggle" data-mobile-toggle aria-expanded="false" aria-label="Menu">☰</button>
+
+      <nav class="nav" data-nav>
+        <a href="index.html" data-page="home">Home</a>
+        <a href="o-nas-i-oferta.html" data-page="o-nas">O nas i oferta</a>
+        <a href="rezerwacja.html" data-page="rezerwacja">Rezerwacja</a>
+        <a href="zespol-i-opinie.html" data-page="zespol">Zespół i opinie</a>
+        <a href="kontakt.html" data-page="kontakt">Kontakt</a>
+      </nav>
+
+      <div class="nav-cta">
+        <div class="toolbar" aria-label="Ustawienia wyglądu">
+          <button class="btn" type="button" data-font-dec aria-label="Zmniejsz rozmiar tekstu">A−</button>
+          <span class="badge" data-font-size-label aria-label="Aktualny rozmiar tekstu">100%</span>
+          <button class="btn" type="button" data-font-inc aria-label="Zwiększ rozmiar tekstu">A+</button>
+
+          <label class="sr-only" for="fontSelect">Czcionka</label>
+          <select class="select" id="fontSelect" data-font-select aria-label="Wybierz krój pisma">
+            <option value="sans">Sans</option>
+            <option value="serif">Serif</option>
+            <option value="mono">Mono</option>
+          </select>
+
+          <button class="btn btn-link" type="button" data-theme-toggle aria-pressed="false">
+            Tryb: Ciemny
+          </button>
+        </div>
+
+        <a class="btn btn-gold" href="rezerwacja.html">Umów wizytę</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero-wrap">
+    <div class="container">
+      <div class="hero">
+        <div class="hero-bg" style="background-image:url('assets/img/hero-3.jpg')"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <span class="badge">✦ Rezerwacja online</span>
+          <h1>Odkryj swoje piękno na nowo</h1>
+          <p>
+            Doświadcz luksusu i profesjonalizmu w salonie, gdzie pasja spotyka się ze sztuką fryzjerstwa.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#rezerwuj">Zarezerwuj termin</a>
+            <a class="btn btn-link" href="kontakt.html">Masz pytania? Kontakt</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="rezerwuj">
+    <div class="container">
+      <div class="panel pad">
+        <div class="section-title" style="text-align:left; margin-bottom:10px;">
+          <h2 style="margin-bottom:6px;">Zarezerwuj wizytę online</h2>
+          <p class="note" style="max-width: none;">
+            Umów się na wizytę w prosty i szybki sposób przez Booksy (lub inny system).
+            Kliknij w przycisk, aby przejść do rezerwacji.
+          </p>
+        </div>
+
+        <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:10px;">
+          <a class="btn btn-gold" href="#" target="_blank" rel="noopener">Przejdź do rezerwacji</a>
+          <a class="btn btn-link" href="o-nas-i-oferta.html#oferta">Zobacz ofertę</a>
+        </div>
+
+        <div class="sep"></div>
+
+        <div class="section-title" style="text-align:left; margin-bottom:10px;">
+          <h2 style="margin-bottom:6px;">Aktualne promocje i pakiety</h2>
+          <p class="note" style="max-width:none;">Skorzystaj z ofert specjalnych i ciesz się wyjątkowymi usługami w lepszych cenach.</p>
+        </div>
+
+        <div class="cards-3" style="margin-top:14px;">
+          <article class="card">
+            <h4>Pakiet Koloryzacji Premium</h4>
+            <p>Pełna koloryzacja z tonowaniem oraz regeneracyjna pielęgnacja Olaplex.</p>
+            <div class="price">450 zł</div>
+            <div style="margin-top:12px;"><a class="btn btn-link" href="#">Zarezerwuj pakiet →</a></div>
+          </article>
+
+          <article class="card">
+            <h4>Strzyżenie z Pielęgnacją</h4>
+            <p>Profesjonalne strzyżenie + maska + relaksujący masaż skóry głowy.</p>
+            <div class="price">180 zł</div>
+            <div style="margin-top:12px;"><a class="btn btn-link" href="#">Zarezerwuj pakiet →</a></div>
+          </article>
+
+          <article class="card">
+            <h4>Metamorfoza „Nowa Ty”</h4>
+            <p>Konsultacja, strzyżenie, koloryzacja oraz stylizacja w jednej wizycie.</p>
+            <div class="price">700 zł</div>
+            <div style="margin-top:12px;"><a class="btn btn-link" href="#">Zarezerwuj pakiet →</a></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:10px;">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>Aura salon</span>
+        </div>
+        <p>Rezerwuj wygodnie online lub zadzwoń – dopasujemy termin.</p>
+      </div>
+
+      <div>
+        <h5>KONTAKT</h5>
+        <p>ul. Piękna 12, 00-001 Warszawa</p>
+        <p>+48 123 456 789</p>
+        <p>kontakt@aurasalon.pl</p>
+      </div>
+
+      <div>
+        <h5>GODZINY OTWARCIA</h5>
+        <p>Poniedziałek – Piątek: 9:00 – 20:00</p>
+        <p>Sobota: 9:00 – 16:00</p>
+        <p>Niedziela: zamknięte</p>
+      </div>
+    </div>
+
+    <div class="mini">
+      <span>© 2026 Aura salon. Wszelkie prawa zastrzeżone.</span>
+      <div class="links">
+        <a href="#">Polityka Prywatności</a>
+        <a href="#">Regulamin</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
